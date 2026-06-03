@@ -1,0 +1,8 @@
+docling
+streamlit
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+google-generativeai
+python-dotenv
